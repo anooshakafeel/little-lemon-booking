@@ -1,0 +1,16 @@
+.App {
+  font-family: "Karla", "Segoe UI", sans-serif;
+  min-height: 100vh;
+  background-color: #f8f8f8;
+}
+
+.site-header {
+  background-color: #495e57;
+  padding: 1rem 2rem;
+}
+
+.site-header h1 {
+  color: #f4ce14;
+  margin: 0;
+  font-size: 1.75rem;
+}

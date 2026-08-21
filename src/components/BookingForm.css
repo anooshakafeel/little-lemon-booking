@@ -1,0 +1,81 @@
+.booking-form {
+  max-width: 480px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.booking-form h2 {
+  color: #495e57;
+  margin-bottom: 1.5rem;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.25rem;
+}
+
+.form-field label {
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+  color: #333333;
+}
+
+.form-field input,
+.form-field select {
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+/* Visible keyboard focus state for accessibility */
+.form-field input:focus,
+.form-field select:focus,
+.submit-btn:focus {
+  outline: 3px solid #f4ce14;
+  outline-offset: 2px;
+}
+
+.form-field input[aria-invalid="true"],
+.form-field select[aria-invalid="true"] {
+  border-color: #d63031;
+}
+
+.error-message {
+  color: #d63031;
+  font-size: 0.85rem;
+  margin-top: 0.35rem;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #f4ce14;
+  color: #333333;
+  font-weight: 700;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.submit-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.submit-btn:not(:disabled):hover {
+  background-color: #e3bc00;
+}
+
+/* Responsive: stack comfortably on small screens */
+@media (max-width: 500px) {
+  .booking-form {
+    margin: 1rem;
+    padding: 1.25rem;
+  }
+}
